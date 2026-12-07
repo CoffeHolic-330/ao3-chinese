@@ -1,4 +1,4 @@
-版本号：1.1.9
+版本号：1.2.0
 维护者：CoffeHolic-330
 更新时间：2026-12-07
 
@@ -34,7 +34,7 @@ Gilbert Comeau = 吉尔伯特·科莫
 
 //球队名字
 Montreal Voyageurs=蒙特利尔 航海家队
-Montreal Metros=蒙特利尔 地铁队
+Montreal Metros=蒙特利尔 大都会队
 Boston Bears=波士顿 熊队
 Boston Raiders=波士顿 突袭者队
 New York Admirals=纽约 海军上将队

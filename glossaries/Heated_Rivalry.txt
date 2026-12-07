@@ -1,6 +1,6 @@
-版本号：1.1.8
+版本号：1.1.9
 维护者：CoffeHolic-330
-更新时间：2026-11-26
+更新时间：2026-12-07
 
 词条
 //人名相关
@@ -57,17 +57,16 @@ Defenseman：后卫
 Goalie：守门员
 Goaltender：守门员
 The Cottage：小屋
-Exclusivity：专属关系
 Power Play：多打少
 Penalty Kill：少打多
 Hat Trick：帽子戏法
 Offside：越位
 Icing：死球
 Slashing：射门违例
-Tripping：绊人犯规
 High-sticking：高棒击球
 Boarding：板墙阻挡
 Roughing：粗暴冲撞
+Chirp：嘲讽
 Penalty Box：受罚席
 Face-off：争球
 Face-off circle：争球圈
@@ -95,15 +94,15 @@ Goal Line：球门线
 Empty Net Goal：空网进球
 Clapper：猛烈撞击
 Tic-Tac-Toe：完美配合进球
-Shift：换班
 Zamboni：冰面清理车
 Lady Byng：莱迪·宾纪念奖
 Bag Skates：罚滑
 xGF：预期进球数
 Sudden death ：金球制
 Puck bunny：冰球宝贝
-puck bunnies：冰球宝贝
+Puck bunnies：冰球宝贝
 Fenwick：Fenwick值
 Corsi：Corsi值
 Chirping：言语挑衅
 Chriped：言语挑衅
+Scouts：球探
